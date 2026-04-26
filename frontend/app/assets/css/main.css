@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme static {
+  --font-sans: 'Instrument Sans', sans-serif;
+  --font-display: 'Fraunces', serif;
+
+  --color-green-50: #f3f6f2;
+  --color-green-100: #e4ebe1;
+  --color-green-200: #c9d6c4;
+  --color-green-300: #a9bba1;
+  --color-green-400: #879c7d;
+  --color-green-500: #6b8162;
+  --color-green-600: #56684f;
+  --color-green-700: #45533f;
+  --color-green-800: #374135;
+  --color-green-900: #2d352b;
+  --color-green-950: #171c16;
+
+  --color-stone-50: #fbfaf7;
+  --color-stone-100: #f3f0e8;
+  --color-stone-200: #e7e1d2;
+  --color-stone-300: #d5ccb7;
+  --color-stone-400: #b4a992;
+  --color-stone-500: #8f8472;
+  --color-stone-600: #736858;
+  --color-stone-700: #5c5246;
+  --color-stone-800: #463f37;
+  --color-stone-900: #302b25;
+  --color-stone-950: #1c1814;
+}
+
+html {
+  color-scheme: light;
+  background: #f6f3ed;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgb(201 214 196 / 0.42), transparent 28%),
+    linear-gradient(180deg, #faf8f3 0%, #f3efe7 100%);
+  color: #1f2621;
+  font-feature-settings: 'liga' 1, 'kern' 1;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(rgb(31 38 33 / 0.028) 1px, transparent 1px), linear-gradient(90deg, rgb(31 38 33 / 0.028) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: linear-gradient(180deg, rgb(0 0 0 / 0.28), transparent 88%);
+}
+
+#__nuxt {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgb(107 129 98 / 0.24);
+  color: #1f2621;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.page-shell {
+  position: relative;
+  overflow: hidden;
+}
+
+.page-shell::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(140deg, rgb(255 255 255 / 0.45), transparent 24%, transparent 76%, rgb(107 129 98 / 0.08));
+}
+
+.paper-panel {
+  border: 1px solid rgb(31 38 33 / 0.09);
+  background: rgb(255 252 247 / 0.78);
+  box-shadow: 0 18px 60px rgb(36 43 37 / 0.08);
+  backdrop-filter: blur(18px);
+}
+
+.paper-panel-strong {
+  border: 1px solid rgb(31 38 33 / 0.11);
+  background: rgb(255 253 249 / 0.92);
+  box-shadow: 0 28px 80px rgb(36 43 37 / 0.1);
+}
+
+.metric-tile {
+  border: 1px solid rgb(31 38 33 / 0.08);
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.92), rgb(248 244 237 / 0.85));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.8);
+}
+
+.accent-wash {
+  background: linear-gradient(135deg, rgb(107 129 98 / 0.18), rgb(107 129 98 / 0.03) 54%, rgb(255 255 255 / 0.65));
+}
+
+.fine-rule {
+  height: 1px;
+  background: linear-gradient(90deg, rgb(31 38 33 / 0), rgb(31 38 33 / 0.14), rgb(31 38 33 / 0));
+}
